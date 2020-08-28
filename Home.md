@@ -5,4 +5,4 @@
 * ### [Domains](https://github.com/plague-anon/TLDSearcher/wiki/Domains)
 
 ## How-to
-* ###[Installation](https://github.com/plague-anon/TLDSearcher/wiki/Installation)
+* ### [Installation](https://github.com/plague-anon/TLDSearcher/wiki/Installation)
