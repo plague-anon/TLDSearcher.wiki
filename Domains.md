@@ -17,12 +17,15 @@ TLDs are categorised by their functions.
 
 ### Country Codes
 Country code top-level domains _(ccTLDs)_ are used to identify a domain that is generally used by people in that country. `google.pl` might be the preferred Google domain for Polish people because the results will be offered in their native language. Some country codes include:
-* United Kingdom - `uk.`
-* Germany - `de.`
-* New Zealand - `nz.`
-* Ukraine - `ua.`
-* Ireland - `ie.`
-* Australia - `au.`
+
+|Country|ccTLD|
+|-------|-----|
+|United Kingdom|uk.|
+|Germany|de.|
+|New Zealand|nz.|
+|Ukraine|ua.|
+|Ireland|ie.|
+|Australia|au.|
 
 ### Generic TLDs
 Generic top-level domains _(gTLDs)_ are the generic, commonly-known TLDs. They include:
