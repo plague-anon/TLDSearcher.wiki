@@ -8,5 +8,9 @@
     * [List of TLD categories](https://tld-list.com/tld-categories)
 * [Wikipedia](https://en.wikipedia.org/wiki/Domain_name)
 ***
-* [Installation](https://github.com/plague-anon/TLDSearcher/wiki/installation)
-* [Usage](https://github.com/plague-anon/TLDSearcher/wiki/usage)
+* [Installation](https://github.com/plague-anon/TLDSearcher/wiki/installation#installation)
+  * [PyPI](https://github.com/plague-anon/TLDSearcher/wiki/installation#pypi)
+  * [Github](https://github.com/plague-anon/TLDSearcher/wiki/installation#github)
+* [Usage](https://github.com/plague-anon/TLDSearcher/wiki/usage#usage)
+  * [Specifying a Target](https://github.com/plague-anon/TLDSearcher/wiki/usage#specifying-a-target-domain)
+  * [Select a TLD to Scan](https://github.com/plague-anon/TLDSearcher/wiki/usage#selecting-tlds-to-scan)
