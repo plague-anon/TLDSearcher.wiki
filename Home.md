@@ -6,3 +6,4 @@
 
 ## How-to
 * ### [Installation](https://github.com/plague-anon/TLDSearcher/wiki/Installation)
+* ### [Usage](https://github.com/plague-anon/TLDSearcher/wiki/Usage)
