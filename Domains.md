@@ -29,19 +29,24 @@ Country code top-level domains _(ccTLDs)_ are used to identify a domain that is 
 
 ### Generic TLDs
 Generic top-level domains _(gTLDs)_ are the generic, commonly-known TLDs. They include:
-* `com.`
-* `org.`
-* `net.`
-* `info.`
-* `biz.`
+|gTLDs|
+|----|
+|com.|
+|org.|
+|net.|
+|info.|
+|biz.|
 
 ### Other Categories
 Some specific companies and even government entities have designated TLDs to use. Here are some examples:
-* Education - `edu.`
-* Government - `gov.` `army.` `mil.`
-* Finance - `money.` `cash.` `gold.` `loan.`
-* Technology - `ai.` `io.` `download.` `tech.`
-* Professional - `pro.` `lawyer.` `careers.` `management.`
+
+|TLD Categories|TLD|
+|-----------|----------|
+|Education|edu.|
+|Government|gov. / army. / mil.|
+|Finance |money. / cash. / gold. / loan.|
+|Technology|ai. / io. / download. / tech.|
+|Professional|pro. / lawyer. / careers. / management.|
 
 
 ***
